@@ -1,0 +1,14 @@
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.csproj.AssemblyReference.cache
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.frmLogin.resources
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.Properties.Resources.resources
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.csproj.GenerateResource.cache
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.csproj.CoreCompileInputs.cache
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.frmDatosPersonales.resources
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.frmMenu.resources
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.frmOperaciones.resources
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad_2.frmSaludo.resources
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\bin\Debug\Actividad 2.exe.config
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\bin\Debug\Actividad 2.exe
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\bin\Debug\Actividad 2.pdb
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.exe
+C:\Users\Juan.277\source\repos\Actividad 2\Actividad 2\obj\Debug\Actividad 2.pdb

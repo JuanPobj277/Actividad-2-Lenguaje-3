@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|c:\\users\\juan.277\\source\\repos\\actividad 2\\actividad 2\\frmdatospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmdatospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmdatospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmdatospersonales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmoperaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmoperaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmsaludo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmsaludo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmoperaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmoperaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmsaludo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmsaludo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\actividad 2\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E522508-E087-4E3C-A034-CB5020998F14}|Actividad 2\\Actividad 2.csproj|solutionrelative:actividad 2\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmOperaciones.cs",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmOperaciones.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmOperaciones.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmOperaciones.cs",
+              "RelativeToolTip": "Actividad 2\\frmOperaciones.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAlwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T05:26:54.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmLogin.cs",
+              "RelativeToolTip": "Actividad 2\\frmLogin.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAlwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:53:01.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDatosPersonales.cs",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmDatosPersonales.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmDatosPersonales.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmDatosPersonales.cs*",
+              "RelativeToolTip": "Actividad 2\\frmDatosPersonales.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAtwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T03:57:21.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmSaludo.cs",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmSaludo.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmSaludo.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmSaludo.cs",
+              "RelativeToolTip": "Actividad 2\\frmSaludo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAD4vyQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T03:35:39.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmMenu.cs",
+              "RelativeToolTip": "Actividad 2\\frmMenu.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAA5wBYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T03:14:56.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmOperaciones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmOperaciones.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmOperaciones.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmOperaciones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Actividad 2\\frmOperaciones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:59:45.645Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmDatosPersonales.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmDatosPersonales.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmDatosPersonales.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmDatosPersonales.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Actividad 2\\frmDatosPersonales.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:59:03.495Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmSaludo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmSaludo.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmSaludo.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmSaludo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Actividad 2\\frmSaludo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:58:19.689Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmMenu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Actividad 2\\frmMenu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:57:46.553Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Actividad 2\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\Juan.277\\source\\repos\\Actividad 2\\Actividad 2\\frmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Actividad 2\\frmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T02:52:44.808Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
